@@ -76,3 +76,14 @@ Wenn zwei Branches dieselbe Stelle einer Datei unterschiedlich verändern und Gi
 
 ### 3. Wie löst man einen Merge-Konflikt?
 Man öffnet die Datei, entscheidet welche Änderung übernommen werden soll und entfert die Markierungen. Danach speichert man die Datei, führt git add aus und schließt den Merge mit git commit ab.
+
+## Szenario 7 - Theoriefragen
+
+### 1. Was macht git revert?
+git revert macht die Änderungen eines früheren Commits rückgängig, indem ein neuer Commit erstellt wird.
+
+### 2. Warum wird dabei ein neuer Commit erstellt?
+Man sieht sowohl die ursprüngliche Änderung als auch deren Rückgängigmachung.
+
+### 3. Was ist der Unterschied zwischen revert und reset?
+revert erstellt einen neuen Commit, der Änderungen rückgängig macht. reset verschiebt den aktuellen Branch-Zeiger auf einem früheren Commit. Dadurch können Commits aus der aktuellen Historie entfert werden.
