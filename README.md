@@ -70,6 +70,9 @@ Da ein abgeschlossener Feature-Branch nicht mehr benötigt wird. Dadurch bleibt 
 Wenn zwei Branches dieselbe Stelle einer Datei unterschiedlich verändern und Git diese Änderungen nicht automatisch zusammenführen kann.
 
 ### 2. Kennzeichnung - Git widersprüchliche Änderung
-- <<<<<<<< HEAD: Beginn der Änderung des aktuellen Branches
-- ======== Trennt die unterschiedlichen Versionen
-- >>>>>>>> brach-name: Ende der Änderungen des anderen Branches
+- < HEAD: Beginn der Änderung des aktuellen Branches
+- = Trennt die unterschiedlichen Versionen
+-   brach-name: Ende der Änderungen des anderen Branches
+
+### 3. Wie löst man einen Merge-Konflikt?
+Man öffnet die Datei, entscheidet welche Änderung übernommen werden soll und entfert die Markierungen. Danach speichert man die Datei, führt git add aus und schließt den Merge mit git commit ab.
