@@ -1,5 +1,5 @@
 1. Software Engineering [hoch]
 2. Java Übung erledingen [niedrig]
 3. Git Übung fertig machen [hoch]
-4. Java Übung bearbeiten [mittel]
+4. Java Übung bearbeiten [niedrig]
 5. Für Software Engineering lernen [hoch]
