@@ -53,3 +53,14 @@ Git passt die Dateien im Working Directory an den ausgewählten Branch an. Man s
 - Hauptbranch bleit stabil
 - Änderungen können getestet werden, bevor sie übernommen werden
 - Mehrere Personen können parallel an unterschiedlichen Finktionen arbeiten
+
+## Szenario 5 - Theoriefragen
+
+### 1. Was macht ein git merge?
+git merge führt Änderungen eines anderen Branches mit dem aktuellen Branch zusammen.
+
+### 2. Was ist ein Fast-Forward-Merge?
+Wenn der aktuelle Branch keine eigenen neuen Commits seit der Abzweigung erhalten hat, ist FFM möglich. Git verschiebt den Branch-Zeiger auf den neuesten Commit.
+
+### 3. Warum sollte man einen Branch nach dem Merge löschen?
+Da ein abgeschlossener Feature-Branch nicht mehr benötigt wird. Dadurch bleibt die Brach-Übersicht übersichtlich.
