@@ -1,4 +1,4 @@
-# Todo App
+# Todo App - Aufgabenverwaltung
 
 Eine einfache Anwendung zur Verwaltung von Aufgaben.
 
