@@ -39,3 +39,17 @@ git restore --staged entfernt Änderungen aus der Staging Area, behält sie aber
 
 ### 2. Welche Änderungen gehen beim Wiederherstellen einer Datei verloren?
 Bei git restore gehen alle nicht comitteten Änderungen an der betroffenden Datei verloren.
+
+## Szenario 4 - Theoriefragen
+
+### 1. Warum arbeitet man mit Branches?
+Branches ermöglichen, neue Funktionen oder Änderungen unabhängig von Hauptprojekt zu entwickel. Dadurch bleibt der Hauptbrach (main) unverändert, bis die Änderungen ferig sind.
+
+### 2. Was passiert mit den Dateien, wenn man zwischen Branches wechelt?
+Git passt die Dateien im Working Directory an den ausgewählten Branch an. Man sieht dann den Dateistand, der in diesem Branch gespeichert ist.
+
+### 3. Welche Vorteile bietet die Arbeit mit Branches?
+- Neue Funktionen können unabhängig entwickelt werden
+- Hauptbranch bleit stabil
+- Änderungen können getestet werden, bevor sie übernommen werden
+- Mehrere Personen können parallel an unterschiedlichen Finktionen arbeiten
