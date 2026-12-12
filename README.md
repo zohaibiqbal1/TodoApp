@@ -1,5 +1,4 @@
-# Todo App - Aufgabenverwaltung
-
+# Todo App - Aufgabenverwaltung (Feature Layout)
 Eine einfache Anwendung zur Verwaltung von Aufgaben.
 
 ## Funktionen
