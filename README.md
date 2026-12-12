@@ -63,3 +63,13 @@ Wenn der aktuelle Branch keine eigenen neuen Commits seit der Abzweigung erhalte
 
 ### 3. Warum sollte man einen Branch nach dem Merge löschen?
 Da ein abgeschlossener Feature-Branch nicht mehr benötigt wird. Dadurch bleibt die Brach-Übersicht übersichtlich.
+
+## Szenario 6 - Theoriefragen
+
+### 1. Wann entsteht ein Merge-Konflikt?
+Wenn zwei Branches dieselbe Stelle einer Datei unterschiedlich verändern und Git diese Änderungen nicht automatisch zusammenführen kann.
+
+### 2. Kennzeichnung - Git widersprüchliche Änderung
+- <<<<<<<< HEAD: Beginn der Änderung des aktuellen Branches
+- ======== Trennt die unterschiedlichen Versionen
+- >>>>>>>> brach-name: Ende der Änderungen des anderen Branches
