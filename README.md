@@ -31,3 +31,11 @@ git diff zeigt noch nicht vorgemerkte Änderungen. git diff --staged zeigt Ände
 ### 3. Warum sind aussagekräftige Commit-Nachrichten wichtig?
 Sie helfen dabei, Änderungen in der Verionsgeschichte zu verstehen.
 
+## Szenario 3 -Theoriefragen
+
+### 1. Unterschied zwischen git restore und git restore --staged
+git restore verwirft Änderungen im Working Directory und stellt den Stand des letzten Commit wieder her.
+git restore --staged entfernt Änderungen aus der Staging Area, behält sie aber im Working Dorectory.
+
+### 2. Welche Änderungen gehen beim Wiederherstellen einer Datei verloren?
+Bei git restore gehen alle nicht comitteten Änderungen an der betroffenden Datei verloren.
