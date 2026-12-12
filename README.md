@@ -1,4 +1,4 @@
-# Todo App
+# Todo App - Feature Layout
 
 Eine einfache Anwendung zur Verwaltung von Aufgaben.
 
