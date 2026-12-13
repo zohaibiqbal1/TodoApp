@@ -4,3 +4,4 @@
 4. Java Übung bearbeiten [niedrig]
 5. Für Software Engineering lernen [hoch]
 6. Für die nächste Prüfung lernen
+7. GitHub Push Test
