@@ -98,3 +98,5 @@ Wenn man gerade an einer Änderung arbeitet, diese aber noch nicht fertig ist un
 
 ### 3. Unterschied zwischen git stash apply und git stash pop?
 git stash apply stellt die gespeicherten Änderungen wieder her, behält den Stah-Eintrag aber bei. git stash pop stellt die Änderungen wieder her und entfernt den Eintrag, wenn die Wiederherstellung erfolgreich war.
+
+# Remote Änderung: Diese Zeile wurde direkt auf GitHub hinzugefügt.
