@@ -111,3 +111,14 @@ git fetch lädt neue Commits und Informationen vom Remote-Repository herunter, i
 
 ### 3. Wofür wird git push verwendet?
 Mit git push werden lokale Commits zum Remote-Repository hochgeladen, sodass die Änderungen auch auf GitHub verfügbar sind.
+
+## Szenario 10 - Theoriefragen
+
+### 1. Herausforderungen, bei mehrere Personen an einem Projekt?
+Es kann zu Merge-Konflikten kommen, wemm mehrere Personen an dieselben Stellen einer Datei verändern. Änderungen müssen auch regelmäßig synchronisiert werden und die Zusammenarbeit zwischen den Branches koordiniert werden.
+
+## 2. Wozu dienen Pull Requests bzw. Merge Requests?
+Pull ermöglicht es, Änderungen vor dem Zusammenführen in einen anderen Branch zu überprüfen. Andere Mitglieder können den Code kontrollieren, Kommentare hinterlassen und Verbesserungsvorschläge machen.
+
+## 3. Warum sollte der main-Branch möglichst stabil bleiben?
+Der main-Branch soll einen funktionierenden und überprüften Projektstand enthalten. Neue Funktionen werden deshalb zuerst in separaten Feature-Branches entwickelt und überprüft, bevor sie in der main integriert werden.
