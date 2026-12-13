@@ -3,3 +3,4 @@
 3. Git Übung fertig machen [hoch]
 4. Java Übung bearbeiten [niedrig]
 5. Für Software Engineering lernen [hoch]
+6. Für die nächste Prüfung lernen
